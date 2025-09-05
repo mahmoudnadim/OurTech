@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Our Tech</title>
+</head>
+
+<body>
+    <nav class='text-center text-3xl'><a href="/">Our Tech</a></nav>
+    <div class="CP heroContainer">
+        <div class="heroLeft">
+            <p class="heroTitle">Empowering Your Business with Modern Web Solutions</p>
+            <p class="heroDesc">We leverage the latest technologies to deliver fast, reliable, and scalable solutions.
+            </p>
+        </div>
+        <div class="heroRight">
+            <img src="./assets/heroImg.svg" alt="" />
+        </div>
+    </div>
+    <div class="main_c">
+        <p class="sectionTitle">Our Technology Stack</p>
+        <div class="flip-cards flex flex-wrap justify-center items-center gap-6">
+            <div class="flip-card_c">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front flex flex-col justify-center items-center">
+                            <div class="img_c flex justify-center items-center">
+                                <img src="./assets/uiIcon.svg" alt="">
+                            </div>
+                            <p class="frontTitle">Interactive UI</p>
+                        </div>
+                        <div class="flip-card-back flex flex-col justify-center items-center">
+                            <p>HTML - CSS</p>
+                            <p>Bootstrap</p>
+                            <p>Tailwind</p>
+                            <p>Sass</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="cardTitle text-center py-4">UI Technology & Framework</p>
+            </div>
+            
+            <div class="flip-card_c">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front flex flex-col justify-center items-center">
+                            <div class="img_c flex justify-center items-center">
+                                <img src="./assets/uiIcon.svg" alt="">
+                            </div>
+                            <p class="frontTitle">PHP</p>
+                        </div>
+                        <div class="flip-card-back flex flex-col justify-center items-center">
+                            <p>Laravel</p>
+                            <p>Livewire</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="cardTitle text-center py-4">Backend Tech & Framework</p>
+            </div>
+            <div class="flip-card_c">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front flex flex-col justify-center items-center">
+                            <div class="img_c flex justify-center items-center">
+                                <img src="./assets/uiIcon.svg" alt="">
+                            </div>
+                            <p class="frontTitle">Javascript</p>
+                        </div>
+                        <div class="flip-card-back flex flex-col justify-center items-center">
+                            <p>Vue</p>
+                            <p>React</p>
+                            <p>Alpine</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="cardTitle text-center py-4">Fronrend Tech & Framework</p>
+            </div>
+            <div class="flip-card_c">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front flex flex-col justify-center items-center">
+                            <div class="img_c flex justify-center items-center">
+                                <img src="./assets/uiIcon.svg" alt="">
+                            </div>
+                            <p class="frontTitle">Database</p>
+                        </div>
+                        <div class="flip-card-back flex flex-col justify-center items-center">
+                            <p>MySQL</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="cardTitle text-center py-4">Backend Tech & Framework</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p class="footerText"></p>
+    </footer>
+
+    <script>
+        const year = new Date().getFullYear().toString()
+        document.querySelector(".footerText").innerHTML = `All Rights Reserved ${year} &copy;`
+    </script>
+</body>
+
+</html>

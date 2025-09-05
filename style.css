@@ -1,0 +1,221 @@
+body {
+    background: linear-gradient(135deg, #0c0c0c 0%, #1a1a2e 15%, #16213e 35%, #0f3460 50%, #533a7d 70%, #8b5a8c 85%, #a0616a 100%);
+    background-repeat: no-repeat;
+    background-size: cover;
+    backdrop-filter: blur(40px);
+}
+nav {
+    color: #f2f2f2;
+  background: rgba(255, 255, 255, 0.2);
+    font-weight: 500;
+    padding: 1.5rem 0;
+}
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.CP {
+  padding: 2rem 5rem;
+}
+.heroContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 5rem;
+    margin-top: 3rem;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    height: 70vh;
+    overflow: hidden;
+    color: #fff;
+}
+.heroContainer img{
+    height: 100%;
+    width: auto;
+}
+.heroLeft, .heroRight{
+    width: calc(50% - 4rem);
+}
+.heroLeft{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.heroTitle{
+    font-size: 2.5rem;
+    font-weight: 600;
+}   
+.heroDesc{
+    font-size: 1.2rem;
+}
+
+
+
+
+.main_c{
+    padding: 4rem 5rem;
+}
+.sectionTitle{
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 500;
+    color: #f2f2f2;
+    padding-bottom: 2.5rem;
+}
+
+.flip-card_c{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.flip-card {
+    width: 250px;
+    height: 250px;
+    position: relative;
+    background-color: transparent;
+    perspective: 1000px;
+}
+.cardTitle{
+  color: #d1d1d1;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+.flip-card-inner {
+  position: absolute;
+  border-radius: 2rem;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform .5s ease-in-out;
+  transform-style: preserve-3d;
+}
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+.flip-card-front {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+    transition: all 0.3s ease;
+}
+.img_c{
+  width: 45%;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+}
+.flip-card-front img{
+  color: #fff;
+    box-shadow: 0 15px 35px rgba(102, 126, 234, 0.4);
+}
+.frontTitle{
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+.flip-card-back {
+  color: white;
+  transform: rotateY(180deg);
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+  color: #fff;
+}
+.flip-card-back p{
+    padding: .5rem;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+
+
+footer{
+  padding: 1rem;
+  font-weight: 500;
+  text-align: center;
+  color: #f2f2f2;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+
+@media (max-width: 1200px){
+  .heroTitle{
+    font-size: 1.8rem !important;
+  }
+  .heroDesc{
+    font-size: 1.2rem;
+  }
+  .heroLeft, .heroRight{
+    width: calc(50% - 1rem);
+  }
+}
+@media (max-width:992px){
+  html{
+      font-size: 14px;
+  }
+  .CP{
+    padding: 2rem;
+   }
+  .heroContainer{
+    padding: 4rem 2.5rem !important;
+    margin: 0 2rem;
+    margin-top: 3rem;
+    text-align: center;
+    gap: 2rem;
+    flex-direction: column-reverse;
+    height:fit-content ;
+  }
+  .heroLeft, .heroRight{
+    width: 90%;
+  }
+  .heroTitle{
+    font-size: 2rem !important;
+  }
+  .heroDesc{
+    font-size: 1.2rem;
+  }
+  .sectionTitle{
+    font-size: 2.2rem;
+  }
+}
+@media (max-width:765px){
+  .heroContainer{
+    padding: 4rem 2.5rem !important;
+    text-align: center;
+    flex-direction: column-reverse;
+    height:fit-content ;
+  }
+  .heroContainer img{
+    width: 100%;
+    height: auto;
+  }
+  .heroTitle{
+    font-size: 1.5rem !important;
+  }
+  .heroDesc{
+    font-size: 1rem;
+  }
+  .flip-card_c{
+    width: 90%;
+  }
+}
+@media (max-width:576px){
+    html{
+        font-size: 16px;
+    }
+}
